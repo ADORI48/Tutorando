@@ -1,0 +1,14 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Esto ayuda a que el borde no ensanche el header */
+}
+
+header {
+    border: 2px solid black;
+}
+
+.logo_header{
+    margin: 2% 0px;
+    text-align: center;
+}
